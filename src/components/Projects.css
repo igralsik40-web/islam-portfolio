@@ -1,0 +1,140 @@
+/* Раздел «Мои проекты» */
+.projects {
+  position: relative;
+  padding: 92px 0 100px;
+  background-color: var(--bg-soft);
+}
+
+/* Сетка 3×3: девять карточек */
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* Обёртка Reveal занимает всю высоту ячейки */
+.projects__reveal {
+  height: 100%;
+}
+
+.projects__reveal > .card {
+  height: 100%;
+}
+
+.project-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px 24px 26px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-md);
+}
+
+/* Метка «Главный проект» над заголовком */
+.project-card__badge {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-strong);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.project-card__title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.project-card__text {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+/* Теги прижаты к низу карточки */
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+  /* Отступ справа, чтобы теги не заходили под круглую кнопку */
+  padding-right: 56px;
+}
+
+.project-card__tag {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Круглая кнопка со стрелкой ↗ в правом нижнем углу */
+.project-card__btn {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background-color: var(--card);
+  color: var(--text);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.project-card__btn:hover {
+  transform: translate(2px, -2px);
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* ===== Адаптивность ===== */
+
+@media (max-width: 980px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .projects {
+    padding: 72px 0 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 22px 20px 24px;
+    border-radius: 20px;
+  }
+}

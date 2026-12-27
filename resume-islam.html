@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zhyldyzov Islam — Resume</title>
+  <style>
+    :root {
+      --white: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+      --orange: #ea580c;
+      --orange-soft: #fff7ed;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--white);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.2pt;
+      line-height: 1.26;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    .sheet {
+      display: grid;
+      grid-template-columns: 37% 63%;
+      width: 210mm;
+      height: 296.7mm;
+      overflow: hidden;
+      background: var(--white);
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .sheet:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .side {
+      padding: 0 6.5mm 8mm;
+      border-right: 1px solid var(--line);
+    }
+
+    .main {
+      padding: 8mm 8.5mm 7mm 8mm;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4mm;
+      margin: 0 -6.5mm 6mm;
+      padding: 8mm 6.5mm;
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .brand__text {
+      margin: 0;
+      font-size: 10.5pt;
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand__mark {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 13mm;
+      height: 13mm;
+      background: var(--ink);
+      color: var(--white);
+      font-size: 12pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+    }
+
+    .block + .block {
+      margin-top: 3.6mm;
+    }
+
+    .block__title {
+      display: flex;
+      align-items: center;
+      gap: 2.4mm;
+      margin: 0 0 2.2mm;
+      color: var(--ink);
+      font-size: 9.4pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .block__title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--orange);
+    }
+
+    .contact-list,
+    .education-list,
+    .achievement-list,
+    .hobby-list,
+    .language-list,
+    .skill-list,
+    .project-list,
+    .experience-list,
+    .writing-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-list li {
+      display: grid;
+      grid-template-columns: 18mm 1fr;
+      gap: 2mm;
+      padding: 1.5mm 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .contact-list span {
+      color: var(--orange);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .contact-list a {
+      color: var(--ink);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .education-item + .education-item {
+      margin-top: 3.6mm;
+    }
+
+    .education-item__date {
+      margin: 0 0 0.8mm;
+      color: var(--orange);
+      font-size: 8.2pt;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .education-item__title {
+      margin: 0 0 0.8mm;
+      font-size: 9.2pt;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .education-item__text {
+      margin: 0;
+      color: var(--muted);
+      text-align: justify;
+    }
+
+    .name {
+      margin: 0;
+      font-size: 23pt;
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+      text-transform: uppercase;
+    }
+
+    .role {
+      margin: 2mm 0 0;
+      color: var(--orange);
+      font-size: 10.5pt;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .summary {
+      margin: 2.8mm 0 0;
+      padding: 2.6mm 0 0 4mm;
+      border-left: 4px solid var(--orange);
+      color: var(--muted);
+      text-align: justify;
+    }
+
+    .achievement-list {
+      display: grid;
+      gap: 1.9mm;
+    }
+
+    .achievement-list li {
+      display: grid;
+      grid-template-columns: 6.4mm 1fr;
+      gap: 2.6mm;
+      align-items: start;
+    }
+
+    .trophy {
+      width: 6.4mm;
+      height: 6.4mm;
+      color: var(--orange);
+    }
+
+    .achievement-list b {
+      display: block;
+      margin-bottom: 0.4mm;
+      font-size: 8.4pt;
+      line-height: 1.16;
+    }
+
+    .achievement-list span {
+      color: var(--muted);
+    }
+
+    .paragraph {
+      margin: 0;
+      color: var(--muted);
+      text-align: justify;
+    }
+
+    .hobby-list {
+      display: grid;
+      gap: 1.8mm;
+    }
+
+    .hobby-list b {
+      color: var(--orange);
+      font-size: 8.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .language-list {
+      display: grid;
+      gap: 1.4mm;
+    }
+
+    .language-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 4mm;
+      padding-bottom: 1.1mm;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .language-list span {
+      color: var(--orange);
+      font-weight: 900;
+    }
+
+    .page-note {
+      margin-top: 3.5mm;
+      padding-top: 2mm;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 7.2pt;
+      text-align: center;
+    }
+
+    .page-note b {
+      color: var(--orange);
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.6mm;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .chip-list li {
+      padding: 1mm 1.8mm;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--orange);
+      background: var(--white);
+      font-size: 8pt;
+      font-weight: 700;
+    }
+
+    .mini-title {
+      margin: 0 0 1.6mm;
+      color: var(--ink);
+      font-size: 8.8pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .project-list li + li,
+    .experience-list li + li {
+      margin-top: 2.6mm;
+      padding-top: 2.4mm;
+      border-top: 1px solid var(--line);
+    }
+
+    .project-list b,
+    .experience-list b {
+      display: block;
+      margin-bottom: 0.6mm;
+      font-size: 8.8pt;
+      line-height: 1.16;
+    }
+
+    .project-list em,
+    .experience-list em {
+      display: block;
+      margin-bottom: 0.7mm;
+      color: var(--orange);
+      font-size: 7.8pt;
+      font-style: normal;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .project-list p,
+    .experience-list p {
+      margin: 0;
+      color: var(--muted);
+      text-align: justify;
+    }
+
+    .experience-list ul {
+      margin: 1mm 0 0;
+      padding-left: 4mm;
+      color: var(--muted);
+      line-height: 1.22;
+    }
+
+    .experience-list li::marker {
+      color: var(--orange);
+    }
+
+    .writing-list li + li {
+      margin-top: 2mm;
+    }
+
+    .writing-list b {
+      display: block;
+      color: var(--ink);
+    }
+
+    .writing-list span {
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <section class="sheet" aria-label="Resume page 1">
+    <aside class="side">
+      <header class="brand">
+        <p class="brand__text">ОКУРМЭН /<br />ОКУУ БОРБОРУ</p>
+        <div class="brand__mark" aria-label="IZ">IZ</div>
+      </header>
+
+      <section class="block">
+        <h2 class="block__title">Contact Me</h2>
+        <ul class="contact-list">
+          <li><span>Name</span><strong>Zhyldyzov Islam</strong></li>
+          <li><span>Location</span><strong>Bishkek / Moscow</strong></li>
+          <li><span>Phone</span><strong>+7 901 353-26-23</strong></li>
+          <li><span>Telegram</span><a href="https://t.me/islam_dev">@islam_dev</a></li>
+          <li><span>GitHub</span><a href="https://github.com/igralsik40-web">github.com/igralsik40-web</a></li>
+          <li><span>Portfolio</span><a href="https://prime-burger-eight.vercel.app">prime-burger-eight.vercel.app</a></li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Education</h2>
+        <div class="education-list">
+          <article class="education-item">
+            <p class="education-item__date">2025 – 2026</p>
+            <h3 class="education-item__title">OKURMEN IT Academy — Frontend Bootcamp</h3>
+            <p class="education-item__text">Full-time frontend intensive in Bishkek: semantic HTML, modern CSS, JavaScript ES6+, TypeScript basics, React, Redux Toolkit, REST API CRUD, routing, Vite, Git and deployment. Built 9 learning projects and defended a graduation SPA before a jury.</p>
+          </article>
+          <article class="education-item">
+            <p class="education-item__date">2023 – 2025</p>
+            <h3 class="education-item__title">KSTU named after I. Razzakov — Information Technologies</h3>
+            <p class="education-item__text">Bachelor studies in information technologies: algorithms, data structures, computer networks and programming fundamentals. Combined university theory with practical frontend work, GitHub activity and competition participation.</p>
+          </article>
+          <article class="education-item">
+            <p class="education-item__date">Specialized school</p>
+            <h3 class="education-item__title">School with honors in mathematics and informatics</h3>
+            <p class="education-item__text">Graduated with honors from a specialized mathematics and informatics school. Strong analytical base, olympiad problem solving and first programming practice shaped the path into web development.</p>
+          </article>
+        </div>
+      </section>
+    </aside>
+
+    <main class="main">
+      <h1 class="name">Zhyldyzov Islam</h1>
+      <p class="role">Frontend Developer</p>
+      <p class="summary">Junior frontend developer from Bishkek, open to work in Bishkek and Moscow. Builds responsive web applications with React, Redux Toolkit, TypeScript and REST API; values clean components, readable code and accessible interfaces.</p>
+
+      <section class="block">
+        <h2 class="block__title">Achievements</h2>
+        <ul class="achievement-list">
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>Web Development Hackathon Winner</b><span>First place among 24 teams: built a request-tracking web service in 48 hours and defended it before the jury.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>Creator of 21+ projects on GitHub</b><span>Published learning and pet projects: React applications, JavaScript utilities, API clients and layout experiments.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>Best Graduation Project — “Prime Burger”</b><span>React + Redux Toolkit SPA with cart, admin CRUD, search, pagination and three interface languages: KG, RU, EN.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>Finalist of Informatics Olympiad</b><span>Reached the final stage after city qualification by solving algorithmic tasks under time pressure.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>OKURMEN Frontend Developer Certificate</b><span>Completed the 6-month intensive and confirmed skills in HTML, CSS, JavaScript, React, Redux Toolkit and REST API.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>Top junior portfolio rating</b><span>Recognized among junior developers for project quality, GitHub activity and competition results.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>JavaScript Essentials Certificate</b><span>Confirmed knowledge of types, functions, closures, asynchronous code, DOM work and ES6+ capabilities.</span></div>
+          </li>
+          <li>
+            <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z" /><path d="M8 5H5.5a2.5 2.5 0 0 0 2.5 4M16 5h2.5a2.5 2.5 0 0 1-2.5 4" /><path d="M12 13v4M9 20h6M10 17h4" /></svg>
+            <div><b>Volleyball Championship Silver Medal</b><span>Team silver medal and “Most Resultative” award; sport develops discipline, stamina, communication and responsibility for a shared result.</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Professional development</h2>
+        <p class="paragraph">Six-month full-time Frontend Bootcamp at OKURMEN IT Academy: semantic HTML5, CSS3, Flexbox, Grid, responsive layout, JavaScript ES6+, TypeScript basics, React hooks, Redux Toolkit, REST API CRUD, React Router, Vite, Git/GitHub and deployment. During the program I built 9 learning projects, connected real API data, handled loading and error states, wrote code reviews and defended “Prime Burger” as the graduation SPA. The program included practice in planning, teamwork, presentation and jury defense, plus an OKURMEN certificate confirming the completed frontend track.</p>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Hobbies</h2>
+        <ul class="hobby-list">
+          <li><b>Sport:</b> volleyball, running and strength training. Team sport taught me discipline, quick decisions and support for teammates under pressure.</li>
+          <li><b>Intellectual interests:</b> chess, logic puzzles, algorithmic tasks and technical articles. I like breaking complex problems into small steps and finding elegant solutions.</li>
+          <li><b>UI/UX design:</b> Figma layouts, typography, color systems, component states and accessible interfaces. I study how visual hierarchy and microinteractions affect usability.</li>
+          <li><b>Programming:</b> pet projects, code refactoring, GitHub activity and studying React/TypeScript patterns. I keep a public coding practice and write short guides for myself.</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Languages</h2>
+        <ul class="language-list">
+          <li><strong>Kyrgyz</strong><span>Native</span></li>
+          <li><strong>Russian</strong><span>Fluent</span></li>
+          <li><strong>English</strong><span>B1</span></li>
+        </ul>
+      </section>
+
+      <p class="page-note"><b>01</b> / 02 · Zhyldyzov Islam · Frontend Developer</p>
+    </main>
+  </section>
+
+  <section class="sheet" aria-label="Resume page 2">
+    <aside class="side">
+      <section class="block">
+        <h2 class="block__title">Technical skills</h2>
+        <ul class="chip-list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript ES6+</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Redux Toolkit</li>
+          <li>REST API</li>
+          <li>Fetch / Axios</li>
+          <li>React Router</li>
+          <li>Vite</li>
+          <li>Git</li>
+          <li>GitHub</li>
+          <li>Vercel</li>
+          <li>AI tools</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Design tools</h2>
+        <ul class="chip-list">
+          <li>Figma</li>
+          <li>Photoshop</li>
+          <li>Canva</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Working approach</h2>
+        <ul class="chip-list">
+          <li>Responsive layout</li>
+          <li>Component architecture</li>
+          <li>Readable code</li>
+          <li>Code review</li>
+          <li>Teamwork</li>
+          <li>Fast iteration</li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Guides and notes</h2>
+        <ul class="writing-list">
+          <li><b>JavaScript: From Basics to ES2024</b><span>Personal guide on types, functions, closures, asynchronous code and DOM work.</span></li>
+          <li><b>React without pain</b><span>Handbook on components, hooks, state and reusable interface parts.</span></li>
+          <li><b>Frontend Layout Guide</b><span>Cheatsheet for Flexbox, CSS Grid, media queries and responsive patterns.</span></li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Availability</h2>
+        <p class="paragraph">Open to frontend internships, junior positions, learning projects and freelance layout work. Ready for Bishkek, Moscow and remote collaboration.</p>
+      </section>
+
+      <p class="page-note"><b>02</b> / 02 · Zhyldyzov Islam · Frontend Developer</p>
+    </aside>
+
+    <main class="main">
+      <section class="block">
+        <h2 class="block__title">Selected projects</h2>
+        <ul class="project-list">
+          <li>
+            <em>Flagship project · React · Redux Toolkit · REST API</em>
+            <b>Prime Burger</b>
+            <p>Full-featured burger restaurant and grill bar website with cart, admin panel CRUD, search, pagination and three interface languages. The project was defended as the best graduation SPA at OKURMEN IT Academy.</p>
+          </li>
+          <li>
+            <em>Learning platform · React · JavaScript · API</em>
+            <b>Okurmen LMS</b>
+            <p>Student platform with courses, lessons, homework and personal progress. Data comes from a learning API and is preserved between sessions; interface is built as reusable React components.</p>
+          </li>
+          <li>
+            <em>Productivity app · React · Redux Toolkit</em>
+            <b>Task Manager Pro</b>
+            <p>Task manager with projects, priorities, deadlines, filters and search. State is stored in Redux Toolkit so the interface updates immediately after every action.</p>
+          </li>
+          <li>
+            <em>API application · JavaScript · Fetch</em>
+            <b>Weather Live App</b>
+            <p>Current weather and multi-day forecast by city. Focused on asynchronous code, loading states, error handling and clear messages for network failures.</p>
+          </li>
+          <li>
+            <em>Data tracker · React · REST API</em>
+            <b>Crypto Tracker</b>
+            <p>Cryptocurrency tracker with prices, 24h change, sorting and search. Practiced handling empty responses, loading states and public API data.</p>
+          </li>
+          <li>
+            <em>Personal website · React · Vite · CSS</em>
+            <b>Personal Portfolio</b>
+            <p>Portfolio website with light/dark themes, EN/RU switching, smooth animations, education, achievements, books, projects and contacts sections.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="block__title">Experience</h2>
+        <ul class="experience-list">
+          <li>
+            <em>2025 – Present · OKURMEN IT Training Center, Bishkek</em>
+            <b>Frontend Developer Intern / Project Mentor</b>
+            <ul>
+              <li>Help students with layout and JavaScript: explain errors, debug code and clarify difficult topics.</li>
+              <li>Develop learning projects on React and Redux Toolkit from idea to deployment.</li>
+              <li>Review homework, suggest cleaner solutions and prepare course materials with the team.</li>
+            </ul>
+          </li>
+          <li>
+            <em>2024 – 2025 · Freelance / learning and pet projects</em>
+            <b>Junior Web Developer</b>
+            <ul>
+              <li>Built responsive landing pages from Figma layouts for acquaintances and small clients.</li>
+              <li>Created React and JavaScript projects: task manager, weather app and currency converter.</li>
+              <li>Connected REST API, handled loading and errors, and deployed projects to Vercel and GitHub Pages.</li>
+            </ul>
+          </li>
+          <li>
+            <em>2023 – 2024 · Bishkek · hackathons and olympiads</em>
+            <b>IT Hackathon Participant / Team Developer</b>
+            <ul>
+              <li>Took part in city and republican web development hackathons and team competitions.</li>
+              <li>Built prototypes in 24–48 hours and defended them before a jury.</li>
+              <li>Responsible for frontend: layout, interface logic and API integration.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <p class="page-note"><b>GitHub</b> github.com/igralsik40-web · <b>Portfolio</b> prime-burger-eight.vercel.app · <b>Telegram</b> @islam_dev</p>
+    </main>
+  </section>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Обёртка карточки-резюме: рамка с PDF */
+.resume-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Оранжевая рамка со встроенным PDF-файлом */
+.resume-frame {
+  height: 520px;
+  overflow: hidden;
+  border: 3px solid #ea580c;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: var(--shadow-lg);
+}
+
+/* PDF внутри рамки занимает всю её площадь и плавно прокручивается */
+.resume-frame iframe {
+  display: block;
+}
+
+/* На небольших экранах карточка занимает всю ширину */
+@media (max-width: 480px) {
+  .resume-wrap {
+    max-width: 100%;
+  }
+}

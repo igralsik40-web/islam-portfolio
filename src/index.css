@@ -1,0 +1,305 @@
+/* ===== Общие стили и цветовые переменные ===== */
+
+/* Светлая тема (используется по умолчанию) */
+:root {
+  /* Цвета фона и текста */
+  --bg: #f8fafc;
+  --bg-soft: #f1f5f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --text-muted: #55647c;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Тёплый терракотово-оранжевый акцент */
+  --accent: #e06d53;
+  --accent-hover: #cf5a40;
+  --accent-strong: #b64a32; /* более тёмный оттенок для мелкого текста на светлом фоне */
+  --accent-soft: rgba(224, 109, 83, 0.1);
+  --accent-border: rgba(224, 109, 83, 0.3);
+
+  /* Дополнительные цвета */
+  --header-bg: rgba(248, 250, 252, 0.82);
+  --overlay: rgba(15, 23, 42, 0.55);
+  --dot-color: rgba(15, 23, 42, 0.09);
+  --hero-glow: rgba(224, 109, 83, 0.2);
+
+  /* Тени */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 14px 34px -16px rgba(15, 23, 42, 0.22);
+  --shadow-lg: 0 32px 64px -28px rgba(15, 23, 42, 0.32);
+
+  /* Размеры */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --container: 1180px;
+  --header-height: 76px;
+
+  /* Шрифт (Manrope подключается в index.html, остальные — запасные) */
+  --font-main: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  color-scheme: light;
+}
+
+/* Тёмная тема: те же переменные, но с другими значениями.
+   Включается атрибутом data-theme="dark" на теге <html>. */
+[data-theme='dark'] {
+  --bg: #0b1220;
+  --bg-soft: #16213a;
+  --card: #111a2e;
+  --text: #e8eef8;
+  --text-muted: #9aa8bf;
+  --border: rgba(148, 163, 184, 0.18);
+  --border-strong: rgba(148, 163, 184, 0.34);
+
+  --accent: #e06d53;
+  --accent-hover: #ef8469;
+  --accent-strong: #f2937c;
+  --accent-soft: rgba(224, 109, 83, 0.15);
+  --accent-border: rgba(224, 109, 83, 0.4);
+
+  --header-bg: rgba(11, 18, 32, 0.82);
+  --overlay: rgba(2, 6, 23, 0.72);
+  --dot-color: rgba(226, 232, 240, 0.09);
+  --hero-glow: rgba(224, 109, 83, 0.16);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 16px 36px -16px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 34px 70px -28px rgba(0, 0, 0, 0.75);
+
+  color-scheme: dark;
+}
+
+/* Сброс стандартных отступов */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Чтобы заголовки разделов не прятались под липкой шапкой при прокрутке */
+  scroll-padding-top: calc(var(--header-height) + 16px);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+blockquote {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ===== Общие классы, которые используют несколько компонентов ===== */
+
+/* Ограничивает ширину контента и центрирует его */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Белая карточка с мягкой рамкой */
+.card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Заголовок раздела: маленькая плашка, крупный заголовок и подзаголовок */
+.section-head {
+  max-width: 660px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.section-head__eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-strong);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.section-head__title {
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.section-head__subtitle {
+  margin-top: 12px;
+  color: var(--text-muted);
+}
+
+/* Список с галочками в кружочках (используется в Hero и About) */
+.check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.check-list__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.check-list__icon {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-strong);
+}
+
+/* Кнопки */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Оранжевая основная кнопка */
+.btn--primary {
+  background-color: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 14px 26px -12px rgba(224, 109, 83, 0.75);
+}
+
+.btn--primary:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Светлая кнопка с рамкой */
+.btn--outline {
+  background-color: var(--card);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.btn--outline:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+/* Небольшая мягкая кнопка для плашек */
+.btn--soft {
+  gap: 6px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  background-color: var(--card);
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
+  font-size: 0.86rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--soft:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+/* На маленьких экранах уменьшаем отступы и высоту шапки */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+}
+
+/* Уважаем настройку «уменьшить движение» в системе */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

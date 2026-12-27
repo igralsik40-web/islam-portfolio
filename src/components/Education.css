@@ -1,0 +1,124 @@
+/* Раздел «Образование» */
+.education {
+  position: relative;
+  padding: 92px 0 100px;
+  background-color: var(--bg);
+}
+
+/* Сетка 3×2: три колонки, шесть карточек */
+.education__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* Обёртка Reveal занимает всю высоту ячейки, чтобы карточки были одной высоты */
+.education__reveal {
+  height: 100%;
+}
+
+.education__reveal > .card {
+  height: 100%;
+}
+
+.education-card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px;
+}
+
+/* Верхняя строка карточки: иконка слева, период справа */
+.education-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.education-card__icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-strong);
+}
+
+.education-card__period {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.education-card__title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.education-card__subtitle {
+  margin-top: 4px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.education-card__text {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+/* Город внизу карточки */
+.education-card__city {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.education-card__city svg {
+  color: var(--accent);
+}
+
+/* ===== Адаптивность ===== */
+
+@media (max-width: 980px) {
+  .education__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .education {
+    padding: 72px 0 80px;
+  }
+}
+
+@media (max-width: 640px) {
+  .education__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 22px 20px;
+    border-radius: 20px;
+  }
+}

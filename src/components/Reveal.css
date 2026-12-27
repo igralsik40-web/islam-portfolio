@@ -1,0 +1,30 @@
+/* Базовое состояние: блок невидим и немного сдвинут в сторону движения */
+.reveal {
+  opacity: 0;
+  transition: opacity 0.7s ease, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+/* Появление снизу вверх */
+.reveal--up {
+  transform: translateY(48px);
+}
+
+/* Появление слева направо */
+.reveal--left {
+  transform: translateX(-56px);
+}
+
+/* Когда IntersectionObserver сообщил, что блок виден, возвращаем его на место */
+.reveal--visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Если пользователь отключил анимации в системе — показываем блоки сразу */
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
