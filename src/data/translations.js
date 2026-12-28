@@ -25,11 +25,11 @@ export const translations = {
     },
 
     hero: {
-      badge: 'Frontend Developer • React & Redux • Выпускник Окурмэн',
+      badge: 'Frontend Developer • React & JavaScript • Выпускник Окурмэн',
       title: 'Ислам Жылдызов',
       points: [
         'Победитель хакатона по веб-разработке',
-        'Frontend-разработчик (React, Redux, JS)',
+        'Frontend-разработчик (React, JavaScript)',
         'Создатель 20+ веб-проектов на GitHub',
       ],
       stats: [
@@ -52,9 +52,9 @@ export const translations = {
       contacts: ['hello@islam.dev', 'github.com/islamdev'],
       educationTitle: 'Education',
       educationName: 'IT-академия «Окурмэн»',
-      educationText: 'Frontend-разработка · React, Redux, JavaScript',
+      educationText: 'Frontend-разработка · React, JavaScript',
       skillsTitle: 'Skills',
-      skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Redux Toolkit', 'Git'],
+      skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Git'],
       languagesTitle: 'Languages',
       languages: [
         { name: 'Кыргызский', level: 'Родной' },
@@ -75,8 +75,8 @@ export const translations = {
       achievements: [
         'Окончил IT-академию «Окурмэн» по направлению «Frontend-разработка»',
         'Создал 20+ учебных и pet-проектов и опубликовал их на GitHub',
-        'Разработал и задеплоил на Vercel полноценный дипломный проект «Prime Burger» на React и Redux Toolkit (43 компонента, корзина с LocalStorage, админ-панель CRUD, поиск, фильтры, 3 языка)',
-        'Освоил HTML, CSS, JavaScript, React, Redux Toolkit, REST API, Git и AI-инструменты для разработки',
+        'Разработал и задеплоил на Vercel полноценный дипломный проект «Prime Burger» на React (43 компонента, корзина с LocalStorage, админ-панель CRUD, поиск, фильтры, 3 языка)',
+        'Освоил HTML, CSS, JavaScript, React, REST API, Git и AI-инструменты для разработки',
       ],
       promoTitle: 'Публикация о пути в IT',
       promoText: 'Как я пришёл в веб-разработку — личная история',
@@ -87,7 +87,6 @@ export const translations = {
         'CSS',
         'JavaScript',
         'React',
-        'Redux Toolkit',
         'REST API',
         'Vite',
         'Git',
@@ -115,15 +114,15 @@ export const translations = {
           period: '2026',
           title: 'Учебный центр ОКУРМЭН IT',
           subtitle: 'Frontend-разработка',
-          text: 'Интенсивное обучение по фронтенд-разработке — HTML, CSS, JavaScript, React и Redux Toolkit. За время обучения создал более 20 учебных репозиториев на GitHub и разработал полноценный дипломный SPA-проект «Prime Burger» с деплоем на Vercel.',
+          text: 'Интенсивное обучение по фронтенд-разработке — HTML, CSS, JavaScript и React. За время обучения создал более 20 учебных репозиториев на GitHub и разработал полноценный дипломный SPA-проект «Prime Burger» с деплоем на Vercel.',
           city: 'Online / Bishkek',
         },
         {
           icon: 'layers',
           period: '2026',
-          title: 'Модуль React и Redux Toolkit',
+          title: 'Модуль React',
           subtitle: 'OKURMEN IT Academy',
-          text: 'Практика компонентной архитектуры, хуков (useState, useEffect, useNavigate, useParams), глобального состояния через Redux Toolkit и интеграции с REST API (CRUD).',
+          text: 'Практика компонентной архитектуры, хуков (useState, useEffect, useNavigate, useParams) и интеграции с REST API (CRUD).',
           city: 'Online',
         },
         {
@@ -363,7 +362,7 @@ export const translations = {
         },
         {
           type: 'paragraph',
-          text: 'Сегодня мой основной стек — React, Redux Toolkit, JavaScript и TypeScript. Я работаю с REST API, Fetch и Axios, собираю проекты на Vite и храню код на GitHub. Отдельное место в моём рабочем процессе занимают AI-инструменты: они помогают быстрее разбираться в сложных местах и проверять идеи.',
+          text: 'Сегодня мой основной стек — React, JavaScript и TypeScript. Я работаю с REST API, Fetch и Axios, собираю проекты на Vite и храню код на GitHub. Отдельное место в моём рабочем процессе занимают AI-инструменты: они помогают быстрее разбираться в сложных местах и проверять идеи.',
         },
         { type: 'heading', text: 'Окурмэн, олимпиады и хакатоны' },
         {
@@ -413,11 +412,11 @@ export const translations = {
     },
 
     hero: {
-      badge: 'Frontend Developer • React & Redux • Okurmen Graduate',
+      badge: 'Frontend Developer • React & JavaScript • Okurmen Graduate',
       title: 'Islam Zhyldyzov',
       points: [
         'Web Development Hackathon Winner',
-        'Frontend Developer (React, Redux, JS)',
+        'Frontend Developer (React, JavaScript)',
         'Creator of 20+ web projects on GitHub',
       ],
       stats: [
@@ -439,9 +438,9 @@ export const translations = {
       contacts: ['hello@islam.dev', 'github.com/islamdev'],
       educationTitle: 'Education',
       educationName: 'Okurmen IT Academy',
-      educationText: 'Frontend Development · React, Redux, JavaScript',
+      educationText: 'Frontend Development · React, JavaScript',
       skillsTitle: 'Skills',
-      skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Redux Toolkit', 'Git'],
+      skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Git'],
       languagesTitle: 'Languages',
       languages: [
         { name: 'Kyrgyz', level: 'Native' },
@@ -462,8 +461,8 @@ export const translations = {
       achievements: [
         'Graduated from Okurmen IT Academy as a Frontend Developer',
         'Created 20+ learning and pet projects published on GitHub',
-        'Developed and deployed on Vercel a full-fledged graduation project "Prime Burger" with React and Redux Toolkit (43 components, LocalStorage cart, CRUD admin panel, search, filters, 3 languages)',
-        'Mastered HTML, CSS, JavaScript, React, Redux Toolkit, REST API, Git and AI tools for development',
+        'Developed and deployed on Vercel a full-fledged graduation project "Prime Burger" with React (43 components, LocalStorage cart, CRUD admin panel, search, filters, 3 languages)',
+        'Mastered HTML, CSS, JavaScript, React, REST API, Git and AI tools for development',
       ],
       promoTitle: 'Publication about my path in IT',
       promoText: 'How I got into web development — a personal story',
@@ -474,7 +473,6 @@ export const translations = {
         'CSS',
         'JavaScript',
         'React',
-        'Redux Toolkit',
         'REST API',
         'Vite',
         'Git',
@@ -502,15 +500,15 @@ export const translations = {
           period: '2026',
           title: 'OKURMEN IT Training Center',
           subtitle: 'Frontend Development',
-          text: 'Intensive frontend development training — HTML, CSS, JavaScript, React and Redux Toolkit. During the course I created 20+ learning repositories on GitHub and built a full-fledged graduation SPA project "Prime Burger" deployed on Vercel.',
+          text: 'Intensive frontend development training — HTML, CSS, JavaScript and React. During the course I created 20+ learning repositories on GitHub and built a full-fledged graduation SPA project "Prime Burger" deployed on Vercel.',
           city: 'Online / Bishkek',
         },
         {
           icon: 'layers',
           period: '2026',
-          title: 'React & Redux Toolkit Module',
+          title: 'React Module',
           subtitle: 'OKURMEN IT Academy',
-          text: 'Practice in component architecture, hooks (useState, useEffect, useNavigate, useParams), global state with Redux Toolkit and REST API integration (CRUD).',
+          text: 'Practice in component architecture, hooks (useState, useEffect, useNavigate, useParams) and REST API integration (CRUD).',
           city: 'Online',
         },
         {
@@ -748,7 +746,7 @@ export const translations = {
         },
         {
           type: 'paragraph',
-          text: 'Today my main stack is React, Redux Toolkit, JavaScript and TypeScript. I work with REST API, Fetch and Axios, build projects with Vite and keep my code on GitHub. AI tools hold a special place in my workflow: they help me understand tricky concepts faster and test ideas.',
+          text: 'Today my main stack is React, JavaScript and TypeScript. I work with REST API, Fetch and Axios, build projects with Vite and keep my code on GitHub. AI tools hold a special place in my workflow: they help me understand tricky concepts faster and test ideas.',
         },
         { type: 'heading', text: 'Okurmen, Olympiads and Hackathons' },
         {
