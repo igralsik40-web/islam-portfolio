@@ -1,19 +1,11 @@
 import Reveal from './Reveal'
-import {
-  WhatsAppIcon,
-  InstagramIcon,
-  GithubIcon,
-  TelegramIcon,
-  ArrowUpIcon,
-} from './Icons'
+import { WhatsAppIcon, GithubIcon, ArrowUpIcon } from './Icons'
 import './Contacts.css'
 
 // Соответствие ключа из translations.js и SVG-иконки
 const ICONS = {
   whatsapp: WhatsAppIcon,
-  instagram: InstagramIcon,
   github: GithubIcon,
-  telegram: TelegramIcon,
 }
 
 // Раздел «Контакты» и футер. Анимация строго снизу вверх.

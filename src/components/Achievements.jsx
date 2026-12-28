@@ -5,6 +5,9 @@ import {
   CertificateIcon,
   StarIcon,
   TargetIcon,
+  LayersIcon,
+  CodeIcon,
+  BoltIcon,
   ArrowRightIcon,
 } from './Icons'
 import './Achievements.css'
@@ -16,6 +19,9 @@ const ICONS = {
   certificate: CertificateIcon,
   star: StarIcon,
   target: TargetIcon,
+  layers: LayersIcon,
+  code: CodeIcon,
+  bolt: BoltIcon,
 }
 
 // Раздел «Топ достижения»: 9 карточек в сетке 3×3.

@@ -4,7 +4,6 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Education from './components/Education'
 import Achievements from './components/Achievements'
-import Books from './components/Books'
 import Projects from './components/Projects'
 import Experience from './components/Experience'
 import Contacts from './components/Contacts'
@@ -63,9 +62,6 @@ function App() {
 
         {/* Раздел «Топ достижения» */}
         <Achievements t={t.achievements} />
-
-        {/* Раздел «Мои книги» */}
-        <Books t={t.books} />
 
         {/* Раздел «Мои проекты» */}
         <Projects t={t.projects} closeLabel={t.modal.close} />

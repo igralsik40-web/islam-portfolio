@@ -5,10 +5,10 @@
   background-color: var(--bg-soft);
 }
 
-/* Четыре карточки-ссылки в ряд */
+/* Две широкие карточки-ссылки в ряд */
 .contacts__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
   align-items: stretch;
 }
@@ -122,10 +122,6 @@
 @media (max-width: 900px) {
   .contacts {
     padding: 72px 0 64px;
-  }
-
-  .contacts__grid {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
 
