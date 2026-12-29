@@ -4,10 +4,10 @@ import ProjectModal from './ProjectModal'
 import { ArrowUpRightIcon } from './Icons'
 import './Projects.css'
 
-// Раздел «Мои проекты»: сетка 3×3 из 9 карточек.
+// Раздел «Мои проекты»: сетка карточек с превью проектов.
 // Анимация: карточки появляются снизу вверх и по очереди (задержка растёт с индексом).
-// У первой карточки есть поле demo — кнопка ведёт на живой сайт в новой вкладке.
-// У остальных 8 кнопок открывает модальное окно с подробностями и ссылкой на GitHub.
+// Кнопка-стрелка ↗ в правом нижнем углу каждой карточки открывает модальное окно
+// с подробностями, кнопками GitHub и живого сайта.
 function Projects({ t, closeLabel }) {
   // Индекс проекта, для которого открыто модальное окно (null — окно закрыто)
   const [activeIndex, setActiveIndex] = useState(null)
@@ -38,7 +38,12 @@ function Projects({ t, closeLabel }) {
               className="projects__reveal"
             >
               <article className="card project-card">
-                {/* Метка «Главный проект» есть только у первой карточки */}
+                {/* Картинка-превью проекта над заголовком */}
+                <div className="project-card__preview">
+                  <img src={project.image} alt={project.title} loading="lazy" />
+                </div>
+
+                {/* Метка «Дипломный проект» есть только у первой карточки */}
                 {project.badge && (
                   <span className="project-card__badge">{project.badge}</span>
                 )}
@@ -55,29 +60,17 @@ function Projects({ t, closeLabel }) {
                   ))}
                 </ul>
 
-                {/* Круглая кнопка со стрелкой ↗ в правом нижнем углу */}
-                {project.demo ? (
-                  <a
-                    className="project-card__btn"
-                    href={project.demo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${t.openLiveLabel}: ${project.title}`}
-                    title={`${t.openLiveLabel}: ${project.title}`}
-                  >
-                    <ArrowUpRightIcon size={20} />
-                  </a>
-                ) : (
-                  <button
-                    type="button"
-                    className="project-card__btn"
-                    onClick={() => setActiveIndex(index)}
-                    aria-label={`${t.openDetailsLabel}: ${project.title}`}
-                    title={`${t.openDetailsLabel}: ${project.title}`}
-                  >
-                    <ArrowUpRightIcon size={20} />
-                  </button>
-                )}
+                {/* Круглая кнопка со стрелкой ↗ в правом нижнем углу —
+                    открывает модальное окно с подробностями проекта */}
+                <button
+                  type="button"
+                  className="project-card__btn"
+                  onClick={() => setActiveIndex(index)}
+                  aria-label={`${t.openDetailsLabel}: ${project.title}`}
+                  title={`${t.openDetailsLabel}: ${project.title}`}
+                >
+                  <ArrowUpRightIcon size={20} />
+                </button>
               </article>
             </Reveal>
           ))}

@@ -64,6 +64,9 @@ export const translations = {
       status: 'Открыт к проектам',
       download: 'Скачать PDF',
       openCvLabel: 'Открыть / Скачать PDF',
+      pagesLabel: '2 страницы PDF',
+      openPdfLabel: 'Открыть PDF на весь экран',
+      downloadResumeLabel: 'Скачать резюме (PDF)',
     },
 
     about: {
@@ -192,96 +195,77 @@ export const translations = {
       ],
     },
 
-    // Раздел «Мои проекты»: 9 карточек в сетке 3×3.
-    // У первой карточки есть demo — кнопка ведёт на живой сайт,
-    // у остальных кнопка открывает модальное окно с подробностями.
+    // Раздел «Мои проекты»: 5 проверенных проектов с рабочими ссылками на Vercel и GitHub.
+    // Кнопка-стрелка ↗ на каждой карточке открывает модальное окно с подробностями,
+    // в котором есть кнопки «Открыть на GitHub» и «Открыть сайт».
     projects: {
       eyebrow: 'Проекты',
       title: 'Мои проекты',
       subtitle:
-        'Учебные и pet-проекты, на которых я учился React, JavaScript и работе с API.',
-      openLiveLabel: 'Открыть проект в новой вкладке',
+        'Реальные приложения, задеплоенные на Vercel и опубликованные на GitHub.',
       openDetailsLabel: 'Подробнее о проекте',
       modal: {
-        eyebrow: 'Учебный проект',
+        eyebrow: 'Проект',
         stackTitle: 'Стек технологий',
         github: 'Открыть на GitHub',
+        demo: 'Открыть сайт',
       },
       items: [
         {
           title: 'Prime Burger',
-          badge: 'Главный проект',
-          text: 'Полнофункциональный SPA-сайт бургерной и доставки еды на React: корзина с LocalStorage, админ-панель CRUD, поиск, фильтры и три языка (KG / RU / EN).',
-          tags: ['React', 'JavaScript', 'REST API', 'CSS'],
-          demo: 'https://prime-burger-eight.vercel.app',
-          repo: 'https://github.com/igralsik40-web/prime-burger',
+          badge: 'Дипломный проект',
+          image: '/projects/prime-burger.svg',
+          text: 'SPA-платформа доставки бургеров и бронирования с админ-панелью: корзина, поиск, фильтры и три языка (KG / RU / EN).',
+          tags: ['React', 'JavaScript', 'REST API', 'LocalStorage', 'CSS'],
+          demoUrl: 'https://prime-burger-eight.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/prime-burger',
           details:
-            'Главный дипломный проект — сайт бургерной и доставки еды с полноценной корзиной и админ-панелью. В админке можно добавлять, редактировать и удалять товары, а на сайте работают поиск, фильтры и переключение между кыргызским, русским и английским языками.',
-          stack: ['React', 'JavaScript', 'REST API', 'CSS', 'LocalStorage'],
+            'Дипломный проект — SPA-платформа доставки бургеров и бронирования с полноценной админ-панелью. В админке можно добавлять, редактировать и удалять позиции меню, а на сайте работают корзина с LocalStorage, поиск, фильтры и переключение между кыргызским, русским и английским языками.',
+          stack: ['React', 'JavaScript', 'REST API', 'LocalStorage', 'CSS'],
         },
         {
           title: 'Personal Developer Portfolio',
-          text: 'Адаптивный сайт-портфолио разработчика со встроенным двухстраничным PDF-резюме и переключателем RU / EN.',
+          image: '/projects/portfolio.svg',
+          text: 'Адаптивный сайт-портфолио со встроенным PDF-резюме и переключателем RU / EN.',
           tags: ['React', 'Vite', 'JavaScript', 'CSS'],
-          demo: 'https://islam-portfolio-rho.vercel.app',
-          repo: 'https://github.com/igralsik40-web/islam-portfolio',
+          demoUrl: 'https://islam-portfolio-rho.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/islam-portfolio',
           details:
             'Личный сайт-портфолио, который вы сейчас открываете: разделы об образовании, достижениях и проектах, встроенное PDF-резюме в оранжевой рамке, переключение языка и плавные анимации при прокрутке.',
           stack: ['React', 'Vite', 'JavaScript', 'CSS'],
         },
         {
-          title: 'Todo List на React',
-          text: 'Учебное todo-приложение на React: добавление задач, поиск, фильтры «Все / Активные / Выполненные» и отметка важных дел.',
-          tags: ['React', 'JavaScript', 'CSS'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-12',
-          details:
-            'Приложение для работы со списком задач: можно добавлять, удалять и искать задачи, отмечать их выполненными и важными. Сделано на функциональных и классовых компонентах, чтобы понять разницу подходов.',
-          stack: ['React', 'JavaScript', 'CSS'],
-        },
-        {
           title: 'Погодное приложение на React',
-          text: 'Погодное приложение: поиск города, температура в °C и влажность. Данные приходят с открытого API OpenWeatherMap.',
+          image: '/projects/weather-app.svg',
+          text: 'Прогноз погоды по городам и странам с подключением внешнего Weather API.',
           tags: ['React', 'JavaScript', 'REST API', 'CSS'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-14',
+          demoUrl: 'https://frontend-task-14.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/frontend-task-14',
           details:
-            'Небольшое приложение про работу с внешним API: вводишь название города — получаешь текущую погоду. Здесь я научился работать с fetch, useEffect и состояниями загрузки.',
+            'Приложение для работы с внешним Weather API: вводишь название города — получаешь текущий прогноз, температуру, влажность и состояние погоды. Здесь я научился работать с fetch, useEffect и состояниями загрузки.',
           stack: ['React', 'JavaScript', 'REST API', 'CSS'],
         },
         {
-          title: 'Многостраничный сайт на React Router',
-          text: 'Учебный многостраничный сайт на React Router: страницы Home, About, News и Contacts с навигацией через Link.',
-          tags: ['React', 'React Router', 'Vite', 'JavaScript'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-15',
+          title: 'Витрина гаджетов',
+          image: '/projects/gadgets-showcase.svg',
+          text: 'Интерактивный каталог товаров с динамической загрузкой карточек и характеристиками.',
+          tags: ['HTML5', 'CSS3', 'JavaScript', 'DOM API'],
+          demoUrl: 'https://frontend-task-7.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/frontend-task-7',
           details:
-            'Проект про роутинг в React: несколько страниц, общий Layout с шапкой и подвалом, переходы между страницами без перезагрузки. Разобрался с вложенными маршрутами и Link.',
-          stack: ['React', 'React Router', 'Vite', 'JavaScript'],
+            'Интерактивный каталог гаджетов: карточки товаров динамически генерируются из данных через DOM API, с характеристиками, ценами и фильтрацией. Сделано на чистом JavaScript без фреймворков.',
+          stack: ['HTML5', 'CSS3', 'JavaScript', 'DOM API'],
         },
         {
-          title: 'Портфолио-лендинг с тёмной темой',
-          text: 'Учебный сайт-портфолио: Hero, обо мне, навыки, проекты и опыт. Есть переключение тёмной и светлой темы через кастомный хук.',
-          tags: ['React', 'Vite', 'JavaScript', 'CSS'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-5',
+          title: 'Todo List — трекер задач',
+          image: '/projects/todo-list.svg',
+          text: 'Интерактивный планировщик задач с добавлением и удалением записей.',
+          tags: ['HTML5', 'CSS3', 'Bootstrap', 'JavaScript'],
+          demoUrl: 'https://frontend-task-2-opal.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/frontend-task-2',
           details:
-            'Одностраничный сайт-портфолио с секциями Hero, About, Skills, Projects и Experience. Сделал кастомный хук useTheme для переключения темы — так я впервые по-настоящему разобрался с хуками.',
-          stack: ['React', 'Vite', 'JavaScript', 'CSS'],
-        },
-        {
-          title: 'Практика JavaScript: DOM и API',
-          text: 'Учебные задания на чистом JavaScript: работа с DOM, события, fetch и CRUD-операции с данными через API.',
-          tags: ['JavaScript', 'DOM', 'REST API'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-9',
-          details:
-            'Серия заданий по JavaScript: рендер списков, обработка событий, запросы к API и методы CRUD (создание, чтение, обновление, удаление). Основа, на которой я построил все свои React-проекты.',
-          stack: ['JavaScript', 'DOM', 'Fetch API', 'REST API'],
-        },
-        {
-          title: 'Верстка сайта Healthy Carely',
-          text: 'Адаптивная верстка медицинского лендинга Healthy Carely: карточки врачей, блоки услуг и форм по макету из Figma.',
-          tags: ['HTML', 'CSS', 'Flexbox'],
-          repo: 'https://github.com/igralsik40-web/papca-4',
-          details:
-            'Ранний учебный проект по вёрстке: сверстал лендинг медицинской клиники по макету — шапка, герой-блок, карточки врачей и подвал. Здесь я освоил Flexbox и работу с макетами.',
-          stack: ['HTML', 'CSS', 'Flexbox'],
+            'Интерактивный планировщик задач: добавление новых записей, отметка выполненных и удаление. Интерфейс собран на Bootstrap, логика написана на чистом JavaScript с работой через DOM.',
+          stack: ['HTML5', 'CSS3', 'Bootstrap', 'JavaScript'],
         },
       ],
     },
@@ -450,6 +434,9 @@ export const translations = {
       status: 'Open to projects',
       download: 'Download PDF',
       openCvLabel: 'Open / Download PDF',
+      pagesLabel: '2-page PDF',
+      openPdfLabel: 'Open PDF full screen',
+      downloadResumeLabel: 'Download resume (PDF)',
     },
 
     about: {
@@ -578,95 +565,76 @@ export const translations = {
       ],
     },
 
-    // Section "My Projects": 9 cards in a 3×3 grid.
-    // The first card has a demo link, the others open a details modal.
+    // Section "My Projects": 5 verified projects with working Vercel and GitHub links.
+    // The ↗ button on each card opens a details modal with "Open on GitHub" and "Live Demo" buttons.
     projects: {
       eyebrow: 'Projects',
       title: 'My Projects',
       subtitle:
-        'Learning and pet projects where I picked up React, JavaScript and working with APIs.',
-      openLiveLabel: 'Open the project in a new tab',
+        'Real applications deployed on Vercel and published on GitHub.',
       openDetailsLabel: 'More about the project',
       modal: {
-        eyebrow: 'Learning project',
+        eyebrow: 'Project',
         stackTitle: 'Tech stack',
         github: 'Open on GitHub',
+        demo: 'Live Demo',
       },
       items: [
         {
           title: 'Prime Burger',
-          badge: 'Featured project',
-          text: 'A full-fledged SPA website for a burger joint and food delivery built with React: LocalStorage cart, CRUD admin panel, search, filters and three languages (KG / RU / EN).',
-          tags: ['React', 'JavaScript', 'REST API', 'CSS'],
-          demo: 'https://prime-burger-eight.vercel.app',
-          repo: 'https://github.com/igralsik40-web/prime-burger',
+          badge: 'Graduation project',
+          image: '/projects/prime-burger.svg',
+          text: 'A burger delivery and booking SPA platform with an admin panel: cart, search, filters and three languages (KG / RU / EN).',
+          tags: ['React', 'JavaScript', 'REST API', 'LocalStorage', 'CSS'],
+          demoUrl: 'https://prime-burger-eight.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/prime-burger',
           details:
-            'My main graduation project — a burger joint and food delivery website with a full cart and an admin panel. The admin panel lets you add, edit and delete products, while the site has search, filters and switching between Kyrgyz, Russian and English.',
-          stack: ['React', 'JavaScript', 'REST API', 'CSS', 'LocalStorage'],
+            'My graduation project — a burger delivery and booking SPA platform with a full-fledged admin panel. The admin panel lets you add, edit and delete menu items, while the site has a LocalStorage cart, search, filters and switching between Kyrgyz, Russian and English.',
+          stack: ['React', 'JavaScript', 'REST API', 'LocalStorage', 'CSS'],
         },
         {
           title: 'Personal Developer Portfolio',
-          text: 'A responsive developer portfolio website with an embedded two-page PDF resume and an RU / EN switcher.',
+          image: '/projects/portfolio.svg',
+          text: 'A responsive portfolio website with an embedded PDF resume and an RU / EN switcher.',
           tags: ['React', 'Vite', 'JavaScript', 'CSS'],
-          demo: 'https://islam-portfolio-rho.vercel.app',
-          repo: 'https://github.com/igralsik40-web/islam-portfolio',
+          demoUrl: 'https://islam-portfolio-rho.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/islam-portfolio',
           details:
             'My personal portfolio website you are looking at right now: sections on education, achievements and projects, an embedded PDF resume in an orange frame, language switching and smooth scroll animations.',
           stack: ['React', 'Vite', 'JavaScript', 'CSS'],
         },
         {
-          title: 'Todo List in React',
-          text: 'A learning todo app in React: adding tasks, search, "All / Active / Done" filters and marking important items.',
-          tags: ['React', 'JavaScript', 'CSS'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-12',
-          details:
-            'An app for managing a task list: you can add, delete and search tasks, and mark them as done or important. Built with both functional and class components to understand the difference between the approaches.',
-          stack: ['React', 'JavaScript', 'CSS'],
-        },
-        {
           title: 'Weather App in React',
-          text: 'A weather app: city search, temperature in °C and humidity. Data comes from the open OpenWeatherMap API.',
+          image: '/projects/weather-app.svg',
+          text: 'Weather forecast for cities and countries powered by an external Weather API.',
           tags: ['React', 'JavaScript', 'REST API', 'CSS'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-14',
+          demoUrl: 'https://frontend-task-14.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/frontend-task-14',
           details:
-            'A small app about working with an external API: type a city name and get the current weather. It taught me to work with fetch, useEffect and loading states.',
+            'An app for working with an external Weather API: type a city name and get the current forecast, temperature, humidity and weather conditions. It taught me to work with fetch, useEffect and loading states.',
           stack: ['React', 'JavaScript', 'REST API', 'CSS'],
         },
         {
-          title: 'Multi-page Site in React Router',
-          text: 'A learning multi-page website in React Router: Home, About, News and Contacts pages with Link navigation.',
-          tags: ['React', 'React Router', 'Vite', 'JavaScript'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-15',
+          title: 'Gadgets Showcase',
+          image: '/projects/gadgets-showcase.svg',
+          text: 'An interactive product catalog with dynamically loaded cards and specifications.',
+          tags: ['HTML5', 'CSS3', 'JavaScript', 'DOM API'],
+          demoUrl: 'https://frontend-task-7.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/frontend-task-7',
           details:
-            'A project about routing in React: several pages, a shared Layout with header and footer, and page transitions without a reload. I figured out nested routes and Link.',
-          stack: ['React', 'React Router', 'Vite', 'JavaScript'],
+            'An interactive gadgets catalog: product cards are dynamically generated from data via the DOM API, with specifications, prices and filtering. Built in plain JavaScript without any frameworks.',
+          stack: ['HTML5', 'CSS3', 'JavaScript', 'DOM API'],
         },
         {
-          title: 'Portfolio Landing with Dark Theme',
-          text: 'A learning portfolio website: Hero, about me, skills, projects and experience. It has a dark / light theme switcher via a custom hook.',
-          tags: ['React', 'Vite', 'JavaScript', 'CSS'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-5',
+          title: 'Todo List — Task Tracker',
+          image: '/projects/todo-list.svg',
+          text: 'An interactive task planner with adding and deleting entries.',
+          tags: ['HTML5', 'CSS3', 'Bootstrap', 'JavaScript'],
+          demoUrl: 'https://frontend-task-2-opal.vercel.app',
+          githubUrl: 'https://github.com/igralsik40-web/frontend-task-2',
           details:
-            'A one-page portfolio website with Hero, About, Skills, Projects and Experience sections. I built a custom useTheme hook for the theme switcher — that is where I truly got hooks.',
-          stack: ['React', 'Vite', 'JavaScript', 'CSS'],
-        },
-        {
-          title: 'JavaScript Practice: DOM and API',
-          text: 'Learning exercises in plain JavaScript: DOM manipulation, events, fetch and CRUD operations with data via API.',
-          tags: ['JavaScript', 'DOM', 'REST API'],
-          repo: 'https://github.com/igralsik40-web/frontend-task-9',
-          details:
-            'A series of JavaScript exercises: rendering lists, handling events, API requests and CRUD methods (create, read, update, delete). The foundation on which I built all my React projects.',
-          stack: ['JavaScript', 'DOM', 'Fetch API', 'REST API'],
-        },
-        {
-          title: 'Healthy Carely Website Layout',
-          text: 'A responsive layout of the Healthy Carely medical landing page: doctor cards, service blocks and forms from a Figma mockup.',
-          tags: ['HTML', 'CSS', 'Flexbox'],
-          repo: 'https://github.com/igralsik40-web/papca-4',
-          details:
-            'An early learning layout project: I coded a medical clinic landing page from a mockup — header, hero block, doctor cards and footer. That is where I mastered Flexbox and working with mockups.',
-          stack: ['HTML', 'CSS', 'Flexbox'],
+            'An interactive task planner: adding new entries, marking them as done and deleting them. The interface is built with Bootstrap and the logic is written in plain JavaScript working through the DOM.',
+          stack: ['HTML5', 'CSS3', 'Bootstrap', 'JavaScript'],
         },
       ],
     },

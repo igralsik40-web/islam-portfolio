@@ -8,7 +8,7 @@
 
 /* Оранжевая рамка со встроенным PDF-файлом */
 .resume-frame {
-  height: 520px;
+  height: 850px;
   overflow: hidden;
   border: 3px solid #ea580c;
   border-radius: 16px;
@@ -16,14 +16,106 @@
   box-shadow: var(--shadow-lg);
 }
 
-/* PDF внутри рамки занимает всю её площадь и плавно прокручивается */
+/* PDF внутри рамки: строгие стили для ПК и планшетов (min-width: 769px) */
 .resume-frame iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 850px;
+  border: none;
   display: block;
 }
 
-/* На небольших экранах карточка занимает всю ширину */
-@media (max-width: 480px) {
+/* Мобильная карточка-предпросмотр скрыта на широких экранах */
+.resume-mobile {
+  display: none;
+}
+
+/* ===== Мобильные экраны (max-width: 768px) ===== */
+/* Кривой мобильный iframe скрываем, вместо него — аккуратная карточка */
+@media (max-width: 768px) {
   .resume-wrap {
     max-width: 100%;
+    width: 100%;
+  }
+
+  .resume-frame {
+    display: none;
+  }
+
+  .resume-mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px 20px;
+    border: 3px solid #ea580c;
+    border-radius: 16px;
+    background: var(--card);
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+  }
+
+  /* Плашка «PDF» в стиле документа */
+  .resume-mobile__icon {
+    align-self: center;
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 80px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 2px solid #ea580c;
+    background: var(--accent-soft);
+    color: var(--accent-strong);
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  .resume-mobile__name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+
+  .resume-mobile__role {
+    margin-top: 4px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--accent-strong);
+  }
+
+  .resume-mobile__skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .resume-mobile__skill {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background-color: var(--bg-soft);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .resume-mobile__pages {
+    margin-top: 12px;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+
+  /* Кнопки на всю ширину карточки */
+  .resume-mobile__btn {
+    width: 100%;
+    margin-top: 12px;
+    white-space: normal;
+    text-align: center;
   }
 }

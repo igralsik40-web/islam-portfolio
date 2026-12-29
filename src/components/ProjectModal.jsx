@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { CloseIcon, GithubIcon } from './Icons'
+import { CloseIcon, ExternalLinkIcon, GithubIcon } from './Icons'
 import './ProjectModal.css'
 
 // Модальное окно с подробным описанием учебного проекта.
@@ -84,16 +84,28 @@ function ProjectModal({ project, labels, closeLabel, onClose }) {
             ))}
           </ul>
 
-          {/* Прямая ссылка на GitHub */}
-          <a
-            className="btn btn--primary project-modal__github"
-            href={project.repo}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <GithubIcon size={18} />
-            {labels.github}
-          </a>
+          {/* Кнопки: GitHub и живой сайт проекта */}
+          <div className="project-modal__actions">
+            <a
+              className="btn btn--primary project-modal__github"
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <GithubIcon size={18} />
+              {labels.github}
+            </a>
+
+            <a
+              className="btn btn--outline project-modal__demo"
+              href={project.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <ExternalLinkIcon size={18} />
+              {labels.demo}
+            </a>
+          </div>
         </div>
       </div>
     </div>

@@ -236,6 +236,16 @@ export function ArrowUpRightIcon({ size = 18 }) {
   )
 }
 
+// Внешняя ссылка — окно со стрелкой наружу (кнопка «Открыть сайт» в модалке)
+export function ExternalLinkIcon({ size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" {...strokeProps}>
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      <path d="M15 3h6v6M10 14 21 3" />
+    </svg>
+  )
+}
+
 // Стрелка вверх — кнопка возврата к началу страницы в футере
 export function ArrowUpIcon({ size = 18 }) {
   return (

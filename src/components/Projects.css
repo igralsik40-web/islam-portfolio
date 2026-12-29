@@ -37,7 +37,26 @@
   box-shadow: var(--shadow-md);
 }
 
-/* Метка «Главный проект» над заголовком */
+/* Картинка-превью проекта: сверху карточки, над заголовком */
+.project-card__preview {
+  height: 165px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-soft);
+}
+
+.project-card__preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* Метка «Дипломный проект» над заголовком */
 .project-card__badge {
   align-self: flex-start;
   margin-bottom: 12px;
